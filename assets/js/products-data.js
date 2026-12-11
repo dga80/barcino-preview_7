@@ -144,7 +144,7 @@ const PRODUCTS = [
     {
         id: "3d-shoulder",
         category: "pork",
-        title: "3D Shoulder, Bone-in With Fat (Paleta 3D con Hueso y Grasa)",
+        title: "3D Shoulder, Boneless With Fat (Paleta 3D sin Hueso y Grasa)",
         description: "Pork shoulder cut with fat cover · Fresh & Frozen",
         thumb: "assets/img/products/pork/08_pala4d/bone-inPorkShoulderWithFat-1.jpg",
         gallery: [
