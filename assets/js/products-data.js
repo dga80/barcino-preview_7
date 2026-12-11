@@ -365,7 +365,8 @@ const PRODUCTS = [
         description: "Flavorful boneless beef chuck roll cut for roasting and manufacturing",
         thumb: "assets/img/products/otm-beef/45 - Aguja.jpg",
         gallery: [
-            "assets/img/products/otm-beef/45 - Aguja.jpg"
+            "assets/img/products/otm-beef/45 - Aguja.jpg",
+            "assets/img/products/otm-beef/beefChuck.jpg"
         ]
     },
     {
