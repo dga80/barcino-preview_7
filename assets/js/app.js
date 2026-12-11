@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
        ========================================================================== */
     const rotator = document.getElementById('aboutRotator');
     if (rotator) {
-        const phrases = ["Our Story,Vision & Values", "Dedication & Excellence", "Industry Experts Since 2022"];
+        const phrases = ["Our Story, Vision & Values", "Dedication & Excellence", "Industry Experts Since 2022"];
         let phraseIndex = 0;
 
         setInterval(() => {

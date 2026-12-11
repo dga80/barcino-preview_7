@@ -483,7 +483,8 @@ header {
 }
 
 .rotator-wrapper {
-    display: inline-block;
+    display: block;
+    min-height: 2.6em;
     color: var(--accent-gold);
     font-weight: 600;
     transition: opacity 0.3s ease, transform 0.3s ease;
