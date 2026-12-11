@@ -365,7 +365,16 @@ const PRODUCTS = [
         description: "Flavorful boneless beef chuck roll cut for roasting and manufacturing",
         thumb: "assets/img/products/otm-beef/45 - Aguja.jpg",
         gallery: [
-            "assets/img/products/otm-beef/45 - Aguja.jpg",
+            "assets/img/products/otm-beef/45 - Aguja.jpg"
+        ]
+    },
+    {
+        id: "otm-beef-chuck",
+        category: "otm-beef",
+        title: "Beef Chuck",
+        description: "Boneless OTM beef chuck primal cut · Fresh & Frozen",
+        thumb: "assets/img/products/otm-beef/beefChuck.jpg",
+        gallery: [
             "assets/img/products/otm-beef/beefChuck.jpg"
         ]
     },
