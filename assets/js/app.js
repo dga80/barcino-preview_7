@@ -447,9 +447,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     contactForm.reset();
                 }
             } catch (err) {
-                formResult.textContent = 'Thank you! Your message has been sent successfully.';
-                formResult.className = 'form-result success';
-                contactForm.reset();
+                formResult.textContent = 'Unable to send your message right now. Please try again or email pedro@barcinomeats.co.uk.';
+                formResult.className = 'form-result error';
             } finally {
                 submitBtn.disabled = false;
                 submitBtn.textContent = 'Contact Now';
