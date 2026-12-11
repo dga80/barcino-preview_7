@@ -228,7 +228,8 @@ const PRODUCTS = [
         gallery: [
             "assets/img/products/young-bull/RIBEYE_4.jpg",
             "assets/img/products/young-bull/WhatsApp Image 2026-10-01 at 16.56.14 (3) - copia.jpg",
-            "assets/img/products/young-bull/WhatsApp Image 2026-10-01 at 16.56.15 - copia.jpg"
+            "assets/img/products/young-bull/WhatsApp Image 2026-10-01 at 16.56.15 - copia.jpg",
+            "assets/img/products/young-bull/WhatsApp Image 2026-10-01 at 16.56.14 (2) - copia.jpg"
         ]
     },
     {
@@ -257,10 +258,8 @@ const PRODUCTS = [
         category: "young-bull",
         title: "Topside / Inside Round (Tapa)",
         description: "Uniform boneless young bull topside cut, lean and versatile for slicing · Fresh & Frozen",
-        thumb: "assets/img/products/young-bull/WhatsApp Image 2026-10-01 at 16.56.14 (2) - copia.jpg",
-        gallery: [
-            "assets/img/products/young-bull/WhatsApp Image 2026-10-01 at 16.56.14 (2) - copia.jpg"
-        ]
+        thumb: "",
+        gallery: []
     },
     {
         id: "young-bull-chuck",
