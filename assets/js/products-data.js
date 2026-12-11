@@ -254,14 +254,6 @@ const PRODUCTS = [
         ]
     },
     {
-        id: "young-bull-topside",
-        category: "young-bull",
-        title: "Topside / Inside Round (Tapa)",
-        description: "Uniform boneless young bull topside cut, lean and versatile for slicing · Fresh & Frozen",
-        thumb: "",
-        gallery: []
-    },
-    {
         id: "young-bull-chuck",
         category: "young-bull",
         title: "Chuck / Neck Roll (Aguja)",
