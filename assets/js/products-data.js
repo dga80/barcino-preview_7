@@ -303,7 +303,9 @@ const PRODUCTS = [
         description: "Lean, boneless OTM beef topside primal cut · Fresh & Frozen",
         thumb: "assets/img/products/otm-beef/7 - Tapa.jpg",
         gallery: [
-            "assets/img/products/otm-beef/7 - Tapa.jpg"
+            "assets/img/products/otm-beef/7 - Tapa.jpg",
+            "assets/img/products/otm-beef/topside_02.jpg",
+            "assets/img/products/otm-beef/topside_03.jpg"
         ]
     },
     {
